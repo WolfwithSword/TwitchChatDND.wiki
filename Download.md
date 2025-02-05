@@ -5,13 +5,18 @@
 
 ![GitHub Release Date](https://img.shields.io/github/release-date-pre/WolfwithSword/TwitchChatDND?style=for-the-badge&label=Latest%20Release) ![GitHub Release](https://img.shields.io/github/v/release/WolfwithSword/TwitchChatDND?include_prereleases&style=for-the-badge)
 
+-------------------------
 
 You can download the [latest from the releases page.](https://github.com/WolfwithSword/TwitchChatDND/releases/tag/latest)
 
 Latest Status: ![Status](https://github.com/WolfwithSword/TwitchChatDND/actions/workflows/build.yml/badge.svg?event=release&branch=main)
 
+-------------------------
 
 For testing out beta nightly features, You can download the [latest **nightly** from the releases page.](https://github.com/WolfwithSword/TwitchChatDND/releases/tag/nightly)
 
 Nightly Status: ![Status](https://github.com/WolfwithSword/TwitchChatDND/actions/workflows/build.yml/badge.svg)
 
+-------------------------
+
+Extract the archive to a folder somewhere and run the executable to run the program. All files in the archive are required.
