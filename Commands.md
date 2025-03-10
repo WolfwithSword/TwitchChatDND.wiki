@@ -24,3 +24,8 @@ These commands and examples are shown using the *default* command names and pref
       - `Zira,Hazel,David`
     - 11L: `!voices elevenlabs`, `!voices 11l`
       - Returns a link, as 11L voices have to be added to an account before their voice-id can be used here.
+# Help
+  - This command [default `dndhelp`] will provide a link to this page.
+  - Ex:
+    - `!dndhelp`
+      - `https://github.com/WolfwithSword/TwitchChatDND/wiki/Commands`
