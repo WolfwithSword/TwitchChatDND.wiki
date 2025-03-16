@@ -63,3 +63,7 @@ In the Browser Source settings for OBS, configure the following:
 When using this browser source in OBS, you can cut off the visuals and sound of the TTS immediately by toggling *off* the visibility of the source. Do this in emergencies if you need to stop the TTS or a specific message from showing up. There is a slight delay after sending to allow you to catch up.
 
 What will be shown is, for each user in an active session, their PFP and username. When talking via TTS, a speech bubble will appear with typing text of the message above.
+
+# Advanced
+
+If you want to run *debug* mode, you can run the exe from command line with parameter `--debug`
