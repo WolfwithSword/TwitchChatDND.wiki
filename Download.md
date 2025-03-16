@@ -7,6 +7,8 @@
 
 -------------------------
 
+Currently, we only have builds compatible for Windows.
+
 You can download the [latest from the releases page.](https://github.com/WolfwithSword/TwitchChatDND/releases/tag/latest)
 
 Latest Status: ![Status](https://github.com/WolfwithSword/TwitchChatDND/actions/workflows/build.yml/badge.svg?event=release&branch=main)

@@ -4,7 +4,7 @@ Most if not all settings for the Twitch bot will update immediately when you cli
 
 ## Channel
 
-Your channel name that will run the chat bot and request authorization from.
+Your channel name that will run the chat bot and request authorization from. This is autopupulated once you have authorized the app to use your login.
 
 ## Command Prefix
 
@@ -17,6 +17,9 @@ See [[Commands|Commands]] for more information
     - Speak
     - Set Voice
     - List Voices
+    - Help
+
+The `help` command and __all cooldowns__ are currently only configurable in the `config.ini` generated after first launch. To configure these settings not available in the UI, please do so when the application is *not* running.
 
 # Browser Source
 
@@ -49,3 +52,4 @@ Remove the currently selected voice. All members with that voice set as their TT
 ### Preview Voice
 When a voice is selected, clicking this will play a preview voice clip of the voice.
 
+Previewing a voice will do a one-time fetch using credits, but will cache voices for a few months if you wish to preview a specific voice again.
