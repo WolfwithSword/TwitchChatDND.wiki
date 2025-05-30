@@ -8,3 +8,9 @@ There is a free plan available, but it is limited to 3 custom voices and 10,000 
 [Elevenlabs subscription plans](https://try.elevenlabs.io/chatdnd)
 
 Once your account is created, you can create an [API key here](https://elevenlabs.io/app/settings/api-keys).
+
+# StreamElements
+
+This program allows you to utilize StreamElement's same TTS Voices.
+
+To use this integration, all you need to do is select a voice from the `streamelements` list.
